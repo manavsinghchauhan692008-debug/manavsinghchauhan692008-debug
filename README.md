@@ -1,5 +1,3 @@
-# Manav Singh Chauhan
-
 I'm a first-year B.Tech Computer Science and Engineering student at Amrita Vishwa Vidyapeetham, Haridwar (2026 to 2030). I build web apps for bus travel and online shopping.
 
 **Projects**

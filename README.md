@@ -4,7 +4,7 @@ I'm a first-year B.Tech Computer Science and Engineering student at Amrita Vishw
 
 - **Apni Bus Uttarakhand**: booking, tickets and tracking for buses between Haridwar and Rishikesh, as a prototype on sample data. [Open the demo](https://manavsinghchauhan692008-debug.github.io/apni-bus-demo/) or [see the code](https://github.com/manavsinghchauhan692008-debug/apni-bus-demo)
 - **ShopSathi**: a Hinglish shopping assistant that compares products and spots fake discounts, on a sample catalog. [Open the demo](https://manavsinghchauhan692008-debug.github.io/shopsathi/) or [see the code](https://github.com/manavsinghchauhan692008-debug/shopsathi)
-- **Course projects**: a night lamp circuit, BLE indoor navigation and sensor data cleaning. [See the code](https://github.com/manavsinghchauhan692008-debug/course-projects)
+- **Course projects**: a night lamp circuit, BLE indoor navigation, sensor data cleaning and calculus in MATLAB. [See the code](https://github.com/manavsinghchauhan692008-debug/course-projects)
 
 I'm learning OOP, discrete math and linear algebra, and looking for summer internships and hackathon teams.
 
